@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/text_drawable"
+    android:padding="16dp"
+    >
+
+    <TextView
+        android:id="@+id/tarifAd"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textColor="@color/txtbackground"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:paddingEnd="50dp"
+        android:textSize="32sp"
+        android:layout_weight="1"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:ellipsize="end"
+
+
+
+
+        />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/tarifGorsel"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="end|bottom"
+
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/circleImageView"
+        app:srcCompat="@drawable/ic_launcher_background" />
+
+        />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>
